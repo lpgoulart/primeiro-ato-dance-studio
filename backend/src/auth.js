@@ -7,7 +7,7 @@ const IN_PRODUCTION = process.env.NODE_ENV === 'production' || !!process.env.REN
 if (!process.env.JWT_SECRET && IN_PRODUCTION) {
   throw new Error('JWT_SECRET must be set in production');
 }
-export const JWT_SECRET = process.env.JWT_SECRET || 'backstage-dev-secret-change-me';
+export const JWT_SECRET = process.env.JWT_SECRET || 'primeiro-ato-dev-secret-change-me';
 
 /** Sessions are short-lived; the account is re-checked on every request (see requireAuth) */
 export const SESSION_TTL = '12h';

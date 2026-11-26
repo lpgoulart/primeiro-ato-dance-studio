@@ -30,7 +30,7 @@ function Hero({ hero }) {
       <motion.div className="container" style={{ y, opacity: fade, position: 'relative' }}>
         <div className="hero-content">
           <motion.span className="eyebrow" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 1 }}>
-            {hero?.eyebrow || 'Manaus · AM'}
+            {hero?.eyebrow || t('Escola de dança')}
           </motion.span>
           {hero && <SplitHeading text={emphasize(hero.title)} delay={0.35} />}
           <motion.p className="lead" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.0, duration: 0.9 }}>
@@ -41,7 +41,7 @@ function Hero({ hero }) {
             <Link to="/horarios" className="btn">{t('Ver horários')}</Link>
           </motion.div>
         </div>
-        <div className="hero-side"><span>{t('São parte')}</span><span className="gold">{t('dos bastidores')}</span></div>
+        <div className="hero-side"><span>{t('Seu primeiro ato')}</span><span className="gold">{t('começa aqui')}</span></div>
       </motion.div>
       <div className="scroll-cue" aria-hidden="true" />
     </section>
@@ -68,7 +68,7 @@ function About({ about, stats }) {
           <Reveal><span className="eyebrow">{t('Nossa essência')}</span></Reveal>
           <Reveal delay={0.1}>
             <p className="big-quote" style={{ marginTop: 22 }}>
-              {t('O palco é consequência.')} <em>{t('O que transforma')}</em> {t('acontece nos bastidores.')}
+              {t('Cada aluno tem o seu')} <em>{t('primeiro ato')}</em>{t('. Estamos lá quando a cortina abre.')}
             </p>
           </Reveal>
         </div>
@@ -103,7 +103,7 @@ function Styles({ styles }) {
             <Reveal><span className="eyebrow">{t('Modalidades')}</span></Reveal>
             <Reveal delay={0.1}><h2>{rich(t('Um estilo para cada *corpo*.'))}</h2></Reveal>
           </div>
-          <Reveal delay={0.2}><p>{t('Do Baby Class aos adultos, turmas por idade e nível com professores apaixonados pelo que fazem.')}</p></Reveal>
+          <Reveal delay={0.2}><p>{t('Do First Steps aos adultos, turmas por idade e nível com professores apaixonados pelo que fazem.')}</p></Reveal>
         </div>
         <Stagger className="styles-grid">
           {(styles || []).map((s, i) => (
@@ -196,7 +196,7 @@ function Testimonials({ items }) {
   return (
     <section className="section" style={{ paddingTop: 0 }}>
       <div className="container">
-        <Reveal style={{ textAlign: 'center', marginBottom: 36 }}><span className="eyebrow">{t('Quem vive o Backstage')}</span></Reveal>
+        <Reveal style={{ textAlign: 'center', marginBottom: 36 }}><span className="eyebrow">{t('Quem vive a Primeiro Ato')}</span></Reveal>
         <div className="testimonial">
           <AnimatePresence mode="wait">
             <motion.div key={i} initial={{ opacity: 0, y: 16, filter: 'blur(6px)' }} animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}

@@ -91,7 +91,7 @@ const LEVELS = [
   { name: 'Pas de Bourrée', min: 400, description: 'Os passos estão ganhando fluidez.' },
   { name: 'Pirouette', min: 800, description: 'Equilíbrio e giro — a dança já é sua.' },
   { name: 'Grand Jeté', min: 1400, description: 'Voando alto! Você é inspiração para a turma.' },
-  { name: 'Estrela do Palco', min: 2200, description: 'Lenda dos bastidores do Backstage.' },
+  { name: 'Estrela do Palco', min: 2200, description: 'Uma lenda dos palcos da escola.' },
 ];
 
 export function journey(stats) {
@@ -144,15 +144,15 @@ export function achievements(studentId, metrics = studentMetrics(studentId)) {
   });
 }
 
-/** iCalendar feed with weekly recurring events for each class schedule (Manaus = UTC-4, no DST) */
+/** iCalendar feed with weekly recurring events for each class schedule (America/Manaus offset, UTC-4, no DST — adjust for the school's time zone) */
 export function buildIcs(student, classes, lang = 'pt') {
-  const L = lang === 'en' ? { with: 'with', team: 'the Backstage team', studio: 'Backstage Dance Studio' } : { with: 'com', team: 'equipe Backstage', studio: 'Backstage Studio de Dança' };
+  const L = lang === 'en' ? { with: 'with', team: 'the Primeiro Ato team', studio: 'Primeiro Ato Dance School' } : { with: 'com', team: 'equipe Primeiro Ato', studio: 'Primeiro Ato Escola de Dança' };
   const pad = (n) => String(n).padStart(2, '0');
   const utc = (d) => `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}T${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}00Z`;
   const BYDAY = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
   const esc = (s = '') => String(s).replace(/[\\,;]/g, (m) => `\\${m}`).replace(/\n/g, '\\n');
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Backstage Studio de Danca//Agenda//PT-BR', 'CALSCALE:GREGORIAN',
-    `X-WR-CALNAME:Backstage · ${esc(student.name)}`];
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Primeiro Ato Escola de Danca//Agenda//PT-BR', 'CALSCALE:GREGORIAN',
+    `X-WR-CALNAME:Primeiro Ato · ${esc(student.name)}`];
   const base = new Date();
   for (const c of classes) {
     for (const s of c.schedules) {
@@ -162,9 +162,9 @@ export function buildIcs(student, classes, lang = 'pt') {
       const [eh, em] = s.end_time.split(':').map(Number);
       const start = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), h + 4, m));
       const end = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), eh + 4, em));
-      lines.push('BEGIN:VEVENT', `UID:bs-${student.id}-${s.id}@backstage`, `DTSTAMP:${utc(new Date())}`,
+      lines.push('BEGIN:VEVENT', `UID:bs-${student.id}-${s.id}@primeiroato`, `DTSTAMP:${utc(new Date())}`,
         `DTSTART:${utc(start)}`, `DTEND:${utc(end)}`, `RRULE:FREQ=WEEKLY;BYDAY=${BYDAY[s.weekday]}`,
-        `SUMMARY:${esc(`${c.name} · Backstage`)}`, `LOCATION:${esc(`${L.studio} — ${c.room || ''}`)}`,
+        `SUMMARY:${esc(`${c.name} · Primeiro Ato`)}`, `LOCATION:${esc(`${L.studio} — ${c.room || ''}`)}`,
         `DESCRIPTION:${esc(`${c.style} ${L.with} ${c.teacher || L.team}`)}`, 'END:VEVENT');
     }
   }

@@ -1,6 +1,6 @@
-# Backstage Studio de Dança — site + sistema de gestão
+# Primeiro Ato Escola de Dança — site + sistema de gestão
 
-Site institucional e sistema de gestão do **Backstage Studio de Dança** (Manaus/AM).
+Site institucional e sistema de gestão da **Primeiro Ato Escola de Dança** — um modelo genérico, pronto para ser adaptado a qualquer escola de dança.
 
 ```
 backstage/
@@ -41,14 +41,14 @@ Para recriar do zero: `cd backend && npm run reset`.
 **Produção:** `cd frontend && npm run build` — o backend passa a servir o `frontend/dist` na mesma porta.
 Defina `JWT_SECRET` e (opcionalmente) `PORT`, `DB_PATH`, `CORS_ORIGIN`.
 
-### Contas de demonstração (senha `backstage123`)
+### Contas de demonstração (senha `primeiroato123`)
 
 | Perfil | E-mail | O que vê |
 |---|---|---|
-| Gestão | `admin@backstage.com` | Sistema completo de gestão |
-| Professora | `professora@backstage.com` | Área do professor (Carolina Reis) |
-| Responsável | `responsavel@backstage.com` | Portal com 2 filhos (Sofia e Miguel) |
-| Aluna adulta | `aluna@backstage.com` | Portal da própria aluna (Larissa) |
+| Gestão | `admin@primeiroato.com` | Sistema completo de gestão |
+| Professora | `professora@primeiroato.com` | Área do professor (Carolina Reis) |
+| Responsável | `responsavel@primeiroato.com` | Portal com 2 filhos (Sofia e Miguel) |
+| Aluna adulta | `aluna@primeiroato.com` | Portal da própria aluna (Larissa) |
 
 > Remova os atalhos de demonstração em `frontend/src/pages/Login.jsx` e troque as senhas antes de publicar.
 
@@ -130,8 +130,8 @@ Autentique em `POST /api/auth/login` e use **Authorize** com o token.
 
 ## Sobre o conteúdo
 
-Bio, 18 anos de história, Manaus, "parte dos bastidores" e os projetos (mostras semestrais 2023–2026, Disney 25')
-vêm do Instagram [@backstage_studiodedanca](https://www.instagram.com/backstage_studiodedanca/).
-**Professores, endereço, telefone, valores, depoimentos e números são fictícios** e devem ser ajustados pelo painel
+**Todo o conteúdo é fictício e genérico**: a escola "Primeiro Ato", sua história de 21 anos, linha do tempo, espetáculos,
+eventos, professores, alunos, depoimentos e números. Endereço, telefone, WhatsApp, e-mail e Instagram (`@seu_instagram`)
+são **placeholders** e devem ser ajustados pelo painel
 *Gestão → Conteúdo do site* (ou no seed em `backend/src/seed.js`). Projetos e eventos aceitam URL de imagem
 para usar as fotos reais do estúdio.

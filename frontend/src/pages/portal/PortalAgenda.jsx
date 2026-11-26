@@ -21,7 +21,7 @@ export default function PortalAgenda() {
 
   const exportIcs = async () => {
     try {
-      await downloadFile(`/portal/students/${o.student.id}/calendar.ics`, `agenda-backstage-${o.student.name.split(' ')[0].toLowerCase()}.ics`);
+      await downloadFile(`/portal/students/${o.student.id}/calendar.ics`, `agenda-primeiro-ato-${o.student.name.split(' ')[0].toLowerCase()}.ics`);
       toast(t('Agenda exportada! Abra o arquivo para adicionar ao seu calendário.'));
     } catch (e) { toast(e.message, 'err'); }
   };

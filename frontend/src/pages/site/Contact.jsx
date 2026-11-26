@@ -48,7 +48,7 @@ export default function Contact() {
               {c.hours && <div className="ci"><Clock /><div><small>{t('Funcionamento')}</small>{c.hours}</div></div>}
             </div>
             <iframe className="map-frame" title={t('Mapa')} loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-              src={`https://www.google.com/maps?q=${encodeURIComponent(c.mapQuery || 'Manaus, AM')}&output=embed`} />
+              src={`https://www.google.com/maps?q=${encodeURIComponent(c.mapQuery || 'Brasil')}&output=embed`} />
           </Reveal>
 
           <Reveal delay={0.15} className="form-card">

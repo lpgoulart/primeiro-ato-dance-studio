@@ -9,7 +9,7 @@ export default function PortalNotices() {
   if (!data) return <Loading />;
   return (
     <>
-      <div className="page-head"><div><h1>{rich(t('Mural *de avisos*'))}</h1><p>{t('Comunicados da equipe Backstage.')}</p></div></div>
+      <div className="page-head"><div><h1>{rich(t('Mural *de avisos*'))}</h1><p>{t('Comunicados da equipe Primeiro Ato.')}</p></div></div>
       <div style={{ display: 'grid', gap: 12, maxWidth: 820 }}>
         {data.length === 0 && <div className="card empty">{t('Nenhum aviso no momento.')}</div>}
         {data.map((a) => (

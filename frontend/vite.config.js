@@ -35,7 +35,8 @@ export default defineConfig({
   base: process.env.VITE_BASE || '/',
   plugins: [react(), cspPlugin],
   server: {
-    port: 5173,
-    proxy: { '/api': 'http://localhost:4000' },
+    port: Number(process.env.WEB_PORT) || 5173,
+    // API_PROXY lets the dev server talk to an API on another port (default: local API on 4000)
+    proxy: { '/api': process.env.API_PROXY || 'http://localhost:4000' },
   },
 });

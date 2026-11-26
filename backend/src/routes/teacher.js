@@ -64,7 +64,7 @@ r.put('/me', (req, res) => {
 r.get('/calendar.ics', (req, res) => {
   const t = me(req);
   res.setHeader('Content-Type', 'text/calendar; charset=utf-8');
-  res.setHeader('Content-Disposition', 'attachment; filename="aulas-backstage.ics"');
+  res.setHeader('Content-Disposition', 'attachment; filename="aulas-primeiro-ato.ics"');
   res.send(buildIcs({ id: `prof${t.id}`, name: req.lang === 'en' ? `${t.name}'s classes` : `Aulas de ${t.name}` }, myClasses(t), req.lang));
 });
 

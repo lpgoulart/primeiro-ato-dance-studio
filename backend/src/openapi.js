@@ -1,5 +1,5 @@
 /**
- * OpenAPI 3.0 specification for the Backstage API.
+ * OpenAPI 3.0 specification for the Primeiro Ato API.
  * Served as JSON at /api/openapi.json and rendered by Swagger UI at /api/docs.
  */
 
@@ -93,7 +93,7 @@ const schemas = {
   },
   LoginRequest: {
     type: 'object', required: ['email', 'password'],
-    properties: { email: { type: 'string', example: 'admin@backstage.com' }, password: { type: 'string', example: 'backstage123' } },
+    properties: { email: { type: 'string', example: 'admin@primeiroato.com' }, password: { type: 'string', example: 'primeiroato123' } },
   },
   LoginResponse: { type: 'object', properties: { token: { type: 'string', description: 'JWT válido por 7 dias' }, user: ref('User') } },
 
@@ -160,7 +160,7 @@ const schemas = {
   },
   TeacherLoginInput: {
     type: 'object', required: ['email'],
-    properties: { email: { type: 'string', example: 'bianca@backstagestudio.com.br' }, password: { type: 'string', minLength: 6, description: 'Obrigatória ao criar; opcional ao alterar (redefine a senha)' } },
+    properties: { email: { type: 'string', example: 'bianca@primeiroato.com.br' }, password: { type: 'string', minLength: 6, description: 'Obrigatória ao criar; opcional ao alterar (redefine a senha)' } },
   },
   ClassLog: {
     type: 'object',
@@ -316,7 +316,7 @@ const schemas = {
     type: 'object', required: ['title', 'date'],
     properties: {
       title: { type: 'string', example: 'Mostra de Fim de Ano' }, description: { type: 'string' }, date: { type: 'string', format: 'date', example: '2026-12-12' },
-      time: { type: 'string', example: '19:00' }, location: { type: 'string', example: 'Teatro Amazonas' }, category: { type: 'string', example: 'Espetáculo' },
+      time: { type: 'string', example: '19:00' }, location: { type: 'string', example: 'Teatro Municipal' }, category: { type: 'string', example: 'Espetáculo' },
       image_url: { type: 'string' }, published: { type: 'boolean', example: true },
     },
   },
@@ -331,7 +331,7 @@ const schemas = {
   Project: {
     type: 'object',
     properties: {
-      id: { type: 'integer' }, title: { type: 'string', example: "Disney 25'" }, year: { type: 'integer', example: 2025 },
+      id: { type: 'integer' }, title: { type: 'string', example: 'Estações' }, year: { type: 'integer', example: 2025 },
       category: { type: 'string' }, description: { type: 'string' }, image_url: { type: 'string', nullable: true },
       color: { type: 'string' }, highlight: { type: 'boolean', description: 'Aparece em destaque na home' }, sort_order: { type: 'integer' },
     },
@@ -457,7 +457,7 @@ const sid = idParam('id', 'ID do aluno (precisa pertencer à conta logada)');
 const paths = {
   /* Auth */
   '/auth/login': { post: op(T.auth, 'Entrar no sistema', { auth: false, body: ref('LoginRequest'), res: ref('LoginResponse'), errors: [400, 401],
-    description: 'Retorna um JWT. Use o botão **Authorize** com `Bearer <token>` para testar as rotas protegidas.\n\nContas de demonstração: `admin@backstage.com`, `professora@backstage.com`, `responsavel@backstage.com`, `aluna@backstage.com` — senha `backstage123`.' }) },
+    description: 'Retorna um JWT. Use o botão **Authorize** com `Bearer <token>` para testar as rotas protegidas.\n\nContas de demonstração: `admin@primeiroato.com`, `professora@primeiroato.com`, `responsavel@primeiroato.com`, `aluna@primeiroato.com` — senha `primeiroato123`.' }) },
   '/auth/me': { get: op(T.auth, 'Usuário logado', { res: ref('User') }) },
   '/auth/me/password': { put: op(T.auth, 'Alterar a própria senha', { body: { type: 'object', required: ['currentPassword', 'newPassword'], properties: { currentPassword: { type: 'string' }, newPassword: { type: 'string', minLength: 6 } } }, res: ref('Ok'), errors: [400] }) },
 
@@ -622,9 +622,9 @@ const paths = {
 export const openapi = {
   openapi: '3.0.3',
   info: {
-    title: 'Backstage Studio de Dança — API',
+    title: 'Primeiro Ato Escola de Dança — API',
     version: '1.0.0',
-    description: 'API do site e do sistema de gestão do **Backstage Studio de Dança** (Manaus/AM).\n\n' +
+    description: 'API do site e do sistema de gestão da **Primeiro Ato Escola de Dança**.\n\n' +
       '- **Site público**: conteúdo dinâmico, eventos, projetos, grade e contato.\n' +
       '- **Portal**: responsáveis e alunos acompanham agenda, frequência, conquistas, mensalidades e eventos.\n' +
       '- **Área do professor**: painel, turmas próprias, chamada e diário de aula.\n' +

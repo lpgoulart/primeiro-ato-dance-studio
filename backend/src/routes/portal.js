@@ -74,7 +74,7 @@ r.get('/students/:id/payments', (req, res) => {
 r.get('/students/:id/calendar.ics', (req, res) => {
   const s = ownStudent(req);
   res.setHeader('Content-Type', 'text/calendar; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="agenda-backstage-${s.id}.ics"`);
+  res.setHeader('Content-Disposition', `attachment; filename="agenda-primeiro-ato-${s.id}.ics"`);
   res.send(buildIcs(s, studentClasses(s.id), req.lang));
 });
 

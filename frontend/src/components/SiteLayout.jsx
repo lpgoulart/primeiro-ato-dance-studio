@@ -19,11 +19,11 @@ const LINKS = [
 
 export function Brand() {
   return (
-    <Link to="/" className="brand" aria-label={t('Backstage Studio de Dança — início')}>
-      <span className="brand-mark">B</span>
+    <Link to="/" className="brand" aria-label={t('Primeiro Ato Escola de Dança — início')}>
+      <span className="brand-mark">P</span>
       <span>
-        <span className="brand-name">Backstage</span>
-        <span className="brand-sub">{t('Studio de Dança')}</span>
+        <span className="brand-name">Primeiro Ato</span>
+        <span className="brand-sub">{t('Escola de Dança')}</span>
       </span>
     </Link>
   );
@@ -56,7 +56,7 @@ function Curtain() {
       <motion.div className="curtain-panel" initial={{ x: 0 }} animate={{ x: '101%' }} transition={{ duration: 1.1, ease, delay: 0.75 }} />
       <motion.div className="curtain-title" initial={{ opacity: 0, y: 12 }} animate={{ opacity: [0, 1, 1, 0], y: 0 }}
         transition={{ duration: 1.3, times: [0, 0.35, 0.7, 1] }}>
-        Backstage
+        Primeiro Ato
       </motion.div>
     </div>
   );
@@ -133,7 +133,7 @@ export default function SiteLayout() {
             <div>
               <Brand />
               <p className="muted" style={{ marginTop: 20, maxWidth: 340, fontSize: 14.5 }}>
-                {t('Há 18 anos impactando vidas, realizando sonhos e construindo amizades através da dança. Manaus · AM.')}
+                {t('Há 21 anos abrindo as cortinas para quem quer dançar — da primeira aula ao primeiro palco.')}
               </p>
             </div>
             <div>
@@ -158,9 +158,9 @@ export default function SiteLayout() {
               </ul>
             </div>
           </div>
-          <div className="footer-word" aria-hidden="true">Backstage</div>
+          <div className="footer-word" aria-hidden="true">Primeiro Ato</div>
           <div className="footer-bottom">
-            <span>© {new Date().getFullYear()} Backstage Studio de Dança · Manaus/AM</span>
+            <span>© {new Date().getFullYear()} Primeiro Ato Escola de Dança</span>
             <span>{contact.hours}</span>
           </div>
         </div>

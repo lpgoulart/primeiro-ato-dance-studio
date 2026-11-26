@@ -45,7 +45,7 @@ export default function Dashboard() {
   return (
     <>
       <div className="page-head">
-        <div><h1>{rich(t('Bastidores *em números*'))}</h1><p>{t('Visão geral do estúdio · atualizado agora')}</p></div>
+        <div><h1>{rich(t('A escola *em números*'))}</h1><p>{t('Visão geral do estúdio · atualizado agora')}</p></div>
         <div className="actions">
           <Link to="/gestao/alunos?novo=1" className="btn btn-primary btn-sm">{t('Novo aluno')}</Link>
           <Link to="/gestao/chamada" className="btn btn-sm">{t('Fazer chamada')}</Link>

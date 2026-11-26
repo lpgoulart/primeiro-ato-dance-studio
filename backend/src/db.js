@@ -267,7 +267,7 @@ function migrate() {
       ['Maratonista', 'Some 50 aulas no estúdio.', 'medal', 'classes_attended', 50],
       ['Multiestilo', 'Dance duas ou mais modalidades.', 'sparkles', 'styles_count', 2],
       ['Rumo ao Palco', 'Confirme presença em um evento.', 'star', 'events_going', 1],
-      ['Parte dos Bastidores', 'Complete 1 ano de Backstage.', 'crown', 'days_enrolled', 365],
+      ['Parte do Elenco', 'Complete 1 ano na Primeiro Ato.', 'crown', 'days_enrolled', 365],
     ];
     defaults.forEach(([title, description, icon, metric, target], i) =>
       run(`INSERT INTO achievements (title, description, icon, metric, target, sort_order) VALUES (?,?,?,?,?,?)`, title, description, icon, metric, target, i + 1));

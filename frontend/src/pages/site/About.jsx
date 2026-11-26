@@ -13,7 +13,7 @@ export default function About() {
       <section className="page-hero">
         <div className="container">
           <Reveal><span className="eyebrow">{t('Sobre a escola')}</span></Reveal>
-          <SplitHeading text={t('18 anos de *bastidores*.')} delay={0.1} />
+          <SplitHeading text={t('21 anos de *primeiros atos*.')} delay={0.1} />
           <Reveal delay={0.4}><p>{about.title}</p></Reveal>
         </div>
       </section>

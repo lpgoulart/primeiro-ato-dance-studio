@@ -32,7 +32,7 @@ export default function TeacherProfile() {
             <Avatar name={data.name} lg />
             <div><div style={{ fontSize: 18, fontWeight: 700 }}>{data.name}</div><div className="muted" style={{ fontSize: 13.5 }}>{data.email_login}</div></div>
           </div>
-          <div className="list-row"><span className="muted">{t('No Backstage desde')}</span><strong>{fmtDate(data.hired_at)}</strong></div>
+          <div className="list-row"><span className="muted">{t('Na escola desde')}</span><strong>{fmtDate(data.hired_at)}</strong></div>
           <div className="list-row"><span className="muted">{t('Hora-aula')}</span><strong>{money(data.hourly_rate)}</strong></div>
           <div className="list-row"><span className="muted">{t('Turmas')}</span><strong>{data.class_count}</strong></div>
           <div className="list-row"><span className="muted">{t('Carga semanal')}</span><strong>{fmtHours(data.weekly_hours)} · {t('{n} aulas', { n: data.weekly_sessions })}</strong></div>

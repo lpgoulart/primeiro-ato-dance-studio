@@ -23,10 +23,11 @@ export default {
   'Área da gestão': 'Management area',
   'API': 'API',
   'API docs': 'API docs',
-  'Backstage Studio de Dança — início': 'Backstage Dance Studio — home',
-  'Studio de Dança': 'Dance Studio',
-  'Há 18 anos impactando vidas, realizando sonhos e construindo amizades através da dança. Manaus · AM.':
-    'For 18 years changing lives, making dreams come true and building friendships through dance. Manaus · Brazil.',
+  'Primeiro Ato Escola de Dança — início': 'Primeiro Ato Dance School — home',
+  'Escola de Dança': 'Dance School',
+  'Escola de dança': 'Dance school',
+  'Há 21 anos abrindo as cortinas para quem quer dançar — da primeira aula ao primeiro palco.':
+    'For 21 years opening the curtains for anyone who wants to dance — from the first class to the first stage.',
   'Gestão': 'Management',
   'Responsável': 'Parent / guardian',
   'Aluno(a)': 'Student',
@@ -40,26 +41,26 @@ export default {
   'Voltar ao início': 'Back to home',
 
   // ── Home ──
-  'São parte': 'They are part',
-  'dos bastidores': 'of backstage',
+  'Seu primeiro ato': 'Your first act',
+  'começa aqui': 'starts here',
   'Agende uma aula': 'Book a class',
   'Ver horários': 'See schedule',
   'Nossa essência': 'Our essence',
-  'O palco é consequência.': 'The stage is the result.',
-  'O que transforma': 'What transforms',
-  'acontece nos bastidores.': 'happens backstage.',
+  'Cada aluno tem o seu': 'Every student has their',
+  'primeiro ato': 'first act',
+  '. Estamos lá quando a cortina abre.': '. We are there when the curtain rises.',
   'Conheça nossa história': 'Discover our story',
   'Modalidades': 'Dance styles',
   'Um estilo para cada *corpo*.': 'A style for every *body*.',
-  'Do Baby Class aos adultos, turmas por idade e nível com professores apaixonados pelo que fazem.':
-    'From Baby Class to adults, classes by age and level with teachers who love what they do.',
+  'Do First Steps aos adultos, turmas por idade e nível com professores apaixonados pelo que fazem.':
+    'From First Steps to adults, classes by age and level with teachers who love what they do.',
   'Agenda': 'Schedule',
   'Próximos *atos*.': 'Upcoming *acts*.',
   'Todos os eventos': 'All events',
   'Trabalhos': 'Our work',
   'Espetáculos que *ficaram*.': 'Shows that *stayed with us*.',
   'Ver todos os projetos': 'See all projects',
-  'Quem vive o Backstage': 'Life at Backstage',
+  'Quem vive a Primeiro Ato': 'Life at Primeiro Ato',
   'Depoimento {n}': 'Testimonial {n}',
   'Sua primeira aula é *por nossa conta*.': 'Your first class is *on us*.',
   'Agendar agora': 'Book now',
@@ -68,7 +69,7 @@ export default {
 
   // ── About ──
   'Sobre a escola': 'About the school',
-  '18 anos de *bastidores*.': '18 years *backstage*.',
+  '21 anos de *primeiros atos*.': '21 years of *first acts*.',
   'Valores': 'Values',
   'O que nos *move*.': 'What *moves* us.',
   'Linha do tempo': 'Timeline',
@@ -81,20 +82,20 @@ export default {
   // ── Projects ──
   'Trabalhos & projetos': 'Work & projects',
   'Histórias contadas em *cena*.': 'Stories told *on stage*.',
-  'Mostras semestrais, espetáculos temáticos, festivais e aulas especiais — um pouco do que já levamos aos palcos de Manaus.':
-    'Semester showcases, themed shows, festivals and special classes — a glimpse of what we have brought to the stages of Manaus.',
+  'Espetáculos temáticos, repertório clássico, festivais e aulas especiais — um pouco do que já levamos ao palco.':
+    'Themed shows, classical repertoire, festivals and special classes — a glimpse of what we have brought to the stage.',
   'Todos': 'All',
 
   // ── Events ──
   'A cortina *sobe* em breve.': 'The curtain *rises* soon.',
-  'Espetáculos, aulões, workshops e tudo o que acontece no Backstage — atualizado direto pela nossa equipe.':
-    'Shows, open classes, workshops and everything happening at Backstage — updated directly by our team.',
+  'Espetáculos, aulões, workshops e tudo o que acontece na Primeiro Ato — atualizado direto pela nossa equipe.':
+    'Shows, open classes, workshops and everything happening at Primeiro Ato — updated directly by our team.',
   'Destaque': 'Highlight',
   'Aviso': 'Notice',
   'Próximos': 'Upcoming',
   'Novos eventos serão anunciados em breve.': 'New events will be announced soon.',
   'Já aconteceu': 'Past events',
-  'Nos *bastidores* da memória.': 'Memories from *backstage*.',
+  'Cenas que *guardamos*.': 'Scenes we *treasure*.',
 
   // ── Schedule ──
   'Encontre o seu *tempo*.': 'Find your *time*.',
@@ -138,16 +139,16 @@ export default {
   'Outro assunto': 'Something else',
 
   // ── Login ──
-  'Bem-vindo aos *bastidores*.': 'Welcome *backstage*.',
+  'Bem-vindo ao *primeiro ato*.': 'Welcome to the *first act*.',
   'Alunos e responsáveis acompanham agenda, frequência e conquistas. Professores fazem a chamada e o diário de aula. A gestão cuida de tudo.':
     'Students and parents follow schedules, attendance and achievements. Teachers take attendance and keep a class diary. Management takes care of everything.',
-  'Backstage Studio de Dança · Manaus': 'Backstage Dance Studio · Manaus',
+  'Primeiro Ato · Escola de Dança': 'Primeiro Ato · Dance School',
   'Voltar ao site': 'Back to website',
   'Área restrita': 'Restricted area',
   'Entrar': 'Sign in',
   'Entrando…': 'Signing in…',
   'Senha': 'Password',
-  'Contas de demonstração · senha backstage123': 'Demo accounts · password backstage123',
+  'Contas de demonstração · senha primeiroato123': 'Demo accounts · password primeiroato123',
   'Gestão do estúdio': 'Studio management',
   'Professora (Carolina Reis)': 'Teacher (Carolina Reis)',
   'Responsável (2 filhos)': 'Parent (2 children)',
@@ -278,7 +279,7 @@ export default {
   'Valor': 'Amount',
   'Pago em': 'Paid on',
   'Mural *de avisos*': 'Notice *board*',
-  'Comunicados da equipe Backstage.': 'Announcements from the Backstage team.',
+  'Comunicados da equipe Primeiro Ato.': 'Announcements from the Primeiro Ato team.',
   'Nenhum aviso no momento.': 'No notices right now.',
   'Fixado': 'Pinned',
   'Exclusivo alunos': 'Students only',
@@ -296,14 +297,14 @@ export default {
   'Dance duas ou mais modalidades.': 'Dance two or more styles.',
   'Rumo ao Palco': 'Stage Bound',
   'Confirme presença em um evento.': 'Confirm attendance at an event.',
-  'Parte dos Bastidores': 'Part of Backstage',
-  'Complete 1 ano de Backstage.': 'Complete 1 year at Backstage.',
+  'Parte do Elenco': 'Part of the Cast',
+  'Complete 1 ano na Primeiro Ato.': 'Complete 1 year at Primeiro Ato.',
   'Todo grande salto começa dobrando os joelhos.': 'Every great leap starts by bending your knees.',
   'Pés esticados e postura firme: você já tem base.': 'Pointed feet and steady posture: you have the basics.',
   'Os passos estão ganhando fluidez.': 'Your steps are flowing.',
   'Equilíbrio e giro — a dança já é sua.': 'Balance and turns — the dance is yours.',
   'Voando alto! Você é inspiração para a turma.': 'Flying high! You inspire your class.',
-  'Lenda dos bastidores do Backstage.': 'A Backstage legend.',
+  'Uma lenda dos palcos da escola.': 'A legend of the school’s stage.',
   'nível': 'level',
 
   // ── Management: shell & dashboard ──
@@ -317,7 +318,7 @@ export default {
   'Financeiro': 'Finance',
   'Conteúdo do site': 'Website content',
   'Mensagens': 'Messages',
-  'Bastidores *em números*': 'Backstage *in numbers*',
+  'A escola *em números*': 'The school *in numbers*',
   'Visão geral do estúdio · atualizado agora': 'Studio overview · updated just now',
   'Novo aluno': 'New student',
   'Fazer chamada': 'Take attendance',
@@ -739,7 +740,7 @@ export default {
   'Nenhum registro ainda. Que tal anotar a aula de hoje?': 'No entries yet. How about writing about today’s class?',
   'Meu *perfil*': 'My *profile*',
   'Seus dados aparecem para a gestão e, se autorizado, na seção Equipe do site.': 'Your details are visible to management and, if enabled, in the website’s Team section.',
-  'No Backstage desde': 'At Backstage since',
+  'Na escola desde': 'At the school since',
   'Hora-aula': 'Hourly rate',
   'Na página Equipe': 'On the Team page',
   'Contrato, hora-aula e turmas são definidos pela gestão.': 'Contract, hourly rate and classes are set by management.',

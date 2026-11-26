@@ -34,7 +34,7 @@ export default function Projects() {
         <div className="container">
           <Reveal><span className="eyebrow">{t('Trabalhos & projetos')}</span></Reveal>
           <SplitHeading text={t('Histórias contadas em *cena*.')} delay={0.1} />
-          <Reveal delay={0.4}><p>{t('Mostras semestrais, espetáculos temáticos, festivais e aulas especiais — um pouco do que já levamos aos palcos de Manaus.')}</p></Reveal>
+          <Reveal delay={0.4}><p>{t('Espetáculos temáticos, repertório clássico, festivais e aulas especiais — um pouco do que já levamos ao palco.')}</p></Reveal>
         </div>
       </section>
       <section className="section" style={{ paddingTop: 0 }}>

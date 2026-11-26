@@ -15,7 +15,7 @@ export default function Events() {
         <div className="container">
           <Reveal><span className="eyebrow">{t('Eventos')}</span></Reveal>
           <SplitHeading text={t('A cortina *sobe* em breve.')} delay={0.1} />
-          <Reveal delay={0.4}><p>{t('Espetáculos, aulões, workshops e tudo o que acontece no Backstage — atualizado direto pela nossa equipe.')}</p></Reveal>
+          <Reveal delay={0.4}><p>{t('Espetáculos, aulões, workshops e tudo o que acontece na Primeiro Ato — atualizado direto pela nossa equipe.')}</p></Reveal>
         </div>
       </section>
 
@@ -48,7 +48,7 @@ export default function Events() {
             <div className="section-head">
               <div>
                 <Reveal><span className="eyebrow">{t('Já aconteceu')}</span></Reveal>
-                <Reveal delay={0.1}><h2>{rich(t('Nos *bastidores* da memória.'))}</h2></Reveal>
+                <Reveal delay={0.1}><h2>{rich(t('Cenas que *guardamos*.'))}</h2></Reveal>
               </div>
             </div>
             <div className="event-list">{past.data.map((ev) => <EventRow key={ev.id} ev={ev} />)}</div>

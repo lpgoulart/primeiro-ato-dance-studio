@@ -36,7 +36,7 @@ app.use('/api/teacher', teacherRoutes);
 
 app.get('/api/openapi.json', (req, res) => res.json(openapi));
 app.use('/api/docs', swaggerUi.serve, swaggerUi.setup(openapi, {
-  customSiteTitle: 'Backstage API · Documentação',
+  customSiteTitle: 'Primeiro Ato API · Documentação',
   customCss: `
     .swagger-ui .topbar { background: #0d0b0e; border-bottom: 1px solid #2a2230; }
     .swagger-ui .topbar .download-url-wrapper { display: none; }
@@ -64,6 +64,6 @@ app.use((err, req, res, next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`🎭 Backstage API em http://localhost:${PORT}`);
+  console.log(`🎭 Primeiro Ato API em http://localhost:${PORT}`);
   console.log(`📚 Documentação (Swagger) em http://localhost:${PORT}/api/docs`);
 });

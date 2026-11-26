@@ -22,7 +22,7 @@
   border: 1px solid var(--line-2); font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--gold);
   background: radial-gradient(circle at 50% 0%, rgba(232, 176, 75, 0.22), transparent 70%);
 }
-.brand-name { font-family: var(--serif); font-size: 21px; letter-spacing: 0.01em; }
+.brand-name { font-family: var(--serif); font-size: 21px; letter-spacing: 0.01em; white-space: nowrap; }
 .brand-sub { display: block; font-size: 10px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--muted); margin-top: 5px; font-family: var(--sans); }
 .nav-links { display: none; align-items: center; gap: 4px; }
 .nav-links a {
@@ -34,7 +34,7 @@
 }
 .nav-cta { display: none; }
 .nav-toggle { display: inline-grid; }
-@media (min-width: 1000px) {
+@media (min-width: 1200px) {
   .nav-links, .nav-cta { display: flex; }
   .nav-toggle { display: none; }
 }
@@ -330,7 +330,7 @@
 /* Footer */
 .footer { border-top: 1px solid var(--line); padding: 72px 0 32px; margin-top: 40px; position: relative; overflow: hidden; }
 .footer-word {
-  font-family: var(--serif); font-style: italic; font-size: clamp(64px, 17vw, 260px); line-height: 0.85; letter-spacing: -0.03em;
+  font-family: var(--serif); font-style: italic; font-size: clamp(52px, 12vw, 200px); line-height: 0.9; letter-spacing: -0.03em;
   color: transparent; -webkit-text-stroke: 1px rgba(244, 236, 228, 0.14); white-space: nowrap; user-select: none; margin-top: 40px;
 }
 .footer-grid { display: grid; gap: 36px; grid-template-columns: 1fr 1fr; }

@@ -9,10 +9,10 @@ import { t, LangSwitch } from '../i18n/index.jsx';
 
 // Demo accounts created by the backend seed (development only)
 const DEMOS = [
-  { label: 'Gestão do estúdio', email: 'admin@backstage.com' },
-  { label: 'Professora (Carolina Reis)', email: 'professora@backstage.com' },
-  { label: 'Responsável (2 filhos)', email: 'responsavel@backstage.com' },
-  { label: 'Aluna adulta', email: 'aluna@backstage.com' },
+  { label: 'Gestão do estúdio', email: 'admin@primeiroato.com' },
+  { label: 'Professora (Carolina Reis)', email: 'professora@primeiroato.com' },
+  { label: 'Responsável (2 filhos)', email: 'responsavel@primeiroato.com' },
+  { label: 'Aluna adulta', email: 'aluna@primeiroato.com' },
 ];
 
 export default function Login() {
@@ -46,12 +46,12 @@ export default function Login() {
       <div className="login-art grain">
         <Brand />
         <div>
-          <SplitHeading as="h2" text={t('Bem-vindo aos *bastidores*.')} delay={0.1} />
+          <SplitHeading as="h2" text={t('Bem-vindo ao *primeiro ato*.')} delay={0.1} />
           <p className="muted" style={{ marginTop: 22, maxWidth: 420 }}>
             {t('Alunos e responsáveis acompanham agenda, frequência e conquistas. Professores fazem a chamada e o diário de aula. A gestão cuida de tudo.')}
           </p>
         </div>
-        <span className="dim" style={{ fontSize: 13 }}>{t('Backstage Studio de Dança · Manaus')}</span>
+        <span className="dim" style={{ fontSize: 13 }}>{t('Primeiro Ato · Escola de Dança')}</span>
       </div>
       <div className="login-form">
         <motion.form className="login-box" onSubmit={submit} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
@@ -70,10 +70,10 @@ export default function Login() {
           <button className="btn btn-primary" disabled={busy}>{busy ? t('Entrando…') : t('Entrar')} <LogIn /></button>
 
           <div style={{ marginTop: 14 }}>
-            <span className="dim" style={{ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase' }}>{t('Contas de demonstração · senha backstage123')}</span>
+            <span className="dim" style={{ fontSize: 12, letterSpacing: '.14em', textTransform: 'uppercase' }}>{t('Contas de demonstração · senha primeiroato123')}</span>
             <div className="demo-list">
               {DEMOS.map((d) => (
-                <button type="button" key={d.email} className="demo-btn" onClick={() => { setEmail(d.email); setPassword('backstage123'); }}>
+                <button type="button" key={d.email} className="demo-btn" onClick={() => { setEmail(d.email); setPassword('primeiroato123'); }}>
                   <span>{t(d.label)}<small>{d.email}</small></span><span className="gold">{t('usar →')}</span>
                 </button>
               ))}

@@ -35,7 +35,7 @@ export default function TeacherHome() {
   const t0 = todayStr();
 
   const exportIcs = async () => {
-    try { await downloadFile('/teacher/calendar.ics', 'minhas-aulas-backstage.ics'); toast(t('Agenda exportada! Abra o arquivo para adicionar ao seu calendário.')); }
+    try { await downloadFile('/teacher/calendar.ics', 'minhas-aulas-primeiro-ato.ics'); toast(t('Agenda exportada! Abra o arquivo para adicionar ao seu calendário.')); }
     catch (e) { toast(e.message, 'err'); }
   };
 
