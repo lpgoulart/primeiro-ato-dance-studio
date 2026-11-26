@@ -32,6 +32,7 @@ jobs:
       - name: Build
         working-directory: frontend
         env:
+          # Base path follows the repository name automatically (e.g. /primeiro-ato-dance-studio/), so renaming the repo only needs a rebuild
           VITE_BASE: /${{ github.event.repository.name }}/
           # Backend URL on Render. Override with a repository variable named API_URL if Render assigns a different address.
           VITE_API_URL: ${{ vars.API_URL || 'https://backstage-dance-studio-api.onrender.com' }}

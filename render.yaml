@@ -1,5 +1,5 @@
 # Render Blueprint — backend API (Node 22 + Express + SQLite)
-# Deploy: https://render.com/deploy?repo=https://github.com/lpgoulart/backstage-dance-studio
+# Deploy: https://render.com/deploy?repo=https://github.com/lpgoulart/primeiro-ato-dance-studio
 services:
   - type: web
     name: backstage-dance-studio-api

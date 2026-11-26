@@ -12,13 +12,13 @@ backstage/
 
 | | URL |
 |---|---|
-| Site (GitHub Pages) | https://lpgoulart.github.io/backstage-dance-studio/ |
+| Site (GitHub Pages) | https://lpgoulart.github.io/primeiro-ato-dance-studio/ |
 | API (Render) | https://backstage-dance-studio-api.onrender.com |
 | Swagger | https://backstage-dance-studio-api.onrender.com/api/docs |
 
 ### Como o deploy funciona
-- **Frontend → GitHub Pages**: a cada push na `main`, o workflow `.github/workflows/deploy-frontend.yml` compila o React com `VITE_BASE=/backstage-dance-studio/` e `VITE_API_URL` (URL da API) e publica na branch `gh-pages`. Em *Settings → Pages*, a fonte deve ser **Deploy from a branch → gh-pages / (root)**.
-- **Backend → Render**: o arquivo `render.yaml` descreve o serviço (Node 22, `rootDir: backend`, health check em `/api/health`, `JWT_SECRET` gerado automaticamente e `CORS_ORIGIN` liberando o GitHub Pages). Para criar: [Deploy to Render](https://render.com/deploy?repo=https://github.com/lpgoulart/backstage-dance-studio).
+- **Frontend → GitHub Pages**: a cada push na `main`, o workflow `.github/workflows/deploy-frontend.yml` compila o React com `VITE_BASE=/primeiro-ato-dance-studio/` (derivado do nome do repositório) e `VITE_API_URL` (URL da API) e publica na branch `gh-pages`. Em *Settings → Pages*, a fonte deve ser **Deploy from a branch → gh-pages / (root)**.
+- **Backend → Render**: o arquivo `render.yaml` descreve o serviço (Node 22, `rootDir: backend`, health check em `/api/health`, `JWT_SECRET` gerado automaticamente e `CORS_ORIGIN` liberando o GitHub Pages). Para criar: [Deploy to Render](https://render.com/deploy?repo=https://github.com/lpgoulart/primeiro-ato-dance-studio).
 - Se o Render atribuir outra URL ao serviço, crie a variável de repositório **`API_URL`** (*Settings → Secrets and variables → Actions → Variables*) com a URL e rode o workflow novamente.
 
 > **Plano gratuito do Render:** o serviço "dorme" após 15 min sem uso — a primeira requisição pode levar ~50 s. O SQLite fica no disco efêmero: os dados voltam ao estado de demonstração a cada novo deploy ou reinício (ótimo para demo; para produção use um disco persistente ou Postgres).
